@@ -546,5 +546,49 @@ export const LOCAL_POSTS: BlogPost[] = [
 <p>I just hope that somewhere along the way, while trying so hard to build a future, I don't completely miss the years I'm living right now.</p>
 <p>Because these are my twenties too.</p>
 <p>And I want to be able to say that I lived them, not just worked through them.</p>`
+  },
+  {
+    slug: "the-joy-of-not-knowing-the-answer",
+    title: "The Joy of Not Knowing the Answer",
+    date: "2026-12-06",
+    tags: ["Personal"],
+    summary: "Reflections on researching image occlusion reconstruction without fabricating what isn't there, learning to be honest about what you don't know, and finding excitement in failed experiments.",
+    readTime: "4 min read",
+    coverImage: null,
+    content: `<p>There's a particular kind of excitement that comes with working on a problem you don't know how to solve.</p>
+<p>Not the excitement of having a great idea or seeing something work for the first time. Something a little different.</p>
+<p>It's the feeling of sitting in front of a problem, knowing that you haven't figured it out yet, but being genuinely curious about what it would take to get there.</p>
+<p>That's where a lot of my recent work has been taking me.</p>
+<p>We've been working on image occlusion reconstruction. The idea sounds simple when you explain it: take an image, identify something that is hiding part of it, and reconstruct what should be behind it.</p>
+<p>But the moment you start looking closely, the problem becomes much more interesting.</p>
+<p>What information is actually available in the image? What can we recover from the visible pixels? Where does the geometry suggest a continuation? How do we distinguish something that can be reconstructed from something we're simply guessing?</p>
+<p>And perhaps the most important question: how do we do all of this without asking an AI model to invent what it thinks belongs there?</p>
+<p>We've tried different approaches. Some looked promising on paper but didn't hold up when tested. Some worked in controlled examples and struggled with real images. There were moments when we thought we had found a direction, only to discover that the underlying assumption wasn't strong enough.</p>
+<p>And that's okay.</p>
+<p>Actually, I've started appreciating that part of the process.</p>
+<p>There's something valuable about finding out that an idea doesn't work before building an entire system around it. It forces you to understand why. It makes you question the assumptions you were initially comfortable with. It pushes you to look at the problem from a different angle.</p>
+<p>I used to think research was mostly about finding something new.</p>
+<p>Now I think a significant part of it is learning to be honest about what you don't know.</p>
+<p>You can't just make an approach look convincing with a few successful examples. You have to ask whether the result is repeatable, whether the mathematics supports it, whether the experiment actually measures what you think it measures, and whether the solution survives outside the examples you originally designed it for.</p>
+<p>That mindset changes how you build things.</p>
+<p>You become less interested in making something look impressive and more interested in understanding whether it is actually correct.</p>
+<p>And honestly, I find that exciting.</p>
+<p>We're not just trying to make an image look complete. We're trying to understand the boundaries of what can be recovered from visual evidence. There's a difference between reconstructing information supported by the image and fabricating information that was never there.</p>
+<p>That distinction has led us into some interesting directions. Geometry, image boundaries, gradients, spatial relationships, mathematical constraints. Things that initially seemed like separate pieces are beginning to feel like parts of a much larger problem.</p>
+<p>I won't pretend we've solved it. We haven't. There are still questions we need to answer, approaches we need to validate, and plenty of room to be wrong.</p>
+<p>But that's no longer something I find discouraging.</p>
+<p>I think one of the best things about working on difficult problems is that they make you better at asking questions. You start noticing details you would have ignored before. You become more careful with claims. You learn to appreciate a small, verified improvement more than a big result that you cannot explain.</p>
+<p>And every failed experiment leaves you with a little more information than you had before.</p>
+<p>Maybe that's what I enjoy most about this kind of work.</p>
+<p>You start with a question. You make an assumption. You build something to test it. The result disagrees with you. So you go back, rethink it, and try to understand what you missed.</p>
+<p>Repeat.</p>
+<p>Somewhere in that process, you become a little better at the problem. And, without really noticing, a little better at thinking too.</p>
+<p>I don't know exactly where this research will lead. I don't know which direction will eventually hold up or what the final solution will look like.</p>
+<p>But I do know that I want to keep exploring it.</p>
+<p>Because not every meaningful day in research ends with a breakthrough. Sometimes, the achievement is discovering that something you believed yesterday isn't true today.</p>
+<p>And that's progress too.</p>
+<p>For someone who loves building things, I think there's something special about learning to slow down, question the obvious, and understand a problem before trying to conquer it.</p>
+<p>There are still so many things I don't know.</p>
+<p>For once, that feels less like a limitation and more like an invitation.</p>`
   }
 ];
